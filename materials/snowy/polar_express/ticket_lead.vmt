@@ -1,0 +1,44 @@
+"VertexLitGeneric"
+{
+    "$baseTexture" "snowy\polar_express\polex_ticket_lead_d"
+    "$bumpmap" "snowy\polar_express\polex_ticket_lead_n"
+    "$phongexponenttexture" "models\proppertextures\metal\brass_e"
+    "$alphatest" "1"
+
+    "$phong" "1"
+    "$phongboost" "1"
+    "$phongexponent" "100"
+    "$phongalbedotint" "1"
+    "$phongalbedoboost" "10"                                //toy around with this
+    "$phongfresnelranges" "[1 0.1 0]"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+       
+    /////////////////
+    "$normalmapalphaenvmapmask" "1"                         //do not touch this
+    /////////////////
+
+    "$envmap" "models\proppertextures\envmaps\specularity_00"
+    "$envmaptint" "[0.663 0.557 0.357]"                 
+
+	"$override" "{255 255 255}"
+	
+    "Proxies"
+    {
+        "EnvMapDarken"
+        {
+            "min" "0"
+            "max" "2"
+            "color" "[0.663 0.557 0.357]"
+        }
+		Equals
+		{
+			srcVar1 $override
+			resultVar $color
+		}
+    }
+}
