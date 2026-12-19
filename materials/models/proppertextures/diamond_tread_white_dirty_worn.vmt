@@ -1,0 +1,34 @@
+"VertexLitGeneric"
+{
+	"$basetexture" 		"models\proppertextures\treadplate\diamond_tread_white"
+	"$bumpmap" 		"models\proppertextures\treadplate\diamond_tread_normal"
+    "$phongexponenttexture" "models\proppertextures\paint\acrylic2\acrylic2hw_e"
+
+    "$color2" "[1 1 1]"
+
+     "$phong" "1"
+     "$phongboost" "0.08"
+     "$phongexponent" "1"
+     "$phongfresnelranges" "[0.2 0.05 0]"
+	
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "0"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+	
+	"$detail" 			"detail\scuffmark_detail"
+	"$detailscale" 		"0.025"
+	"$detailblendfactor" 	"1"
+	"$detailblendmode" 	"2"
+	
+    "Proxies"
+    {
+        "EnvMapDarken"
+        {
+            "min" "0"
+            "max" "0.05"
+        }
+    }
+}
+
