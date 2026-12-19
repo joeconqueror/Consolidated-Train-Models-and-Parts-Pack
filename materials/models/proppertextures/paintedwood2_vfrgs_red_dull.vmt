@@ -4,27 +4,25 @@
 	"$bumpmap" 			"models\proppertextures\wood\wood5_n"
     "$phongexponenttexture" "models\proppertextures\paint\acrylic2\acrylic2hw_e"
 
-	"$normalmapalphaenvmapmask"	"0"
-	"$basemapalphaphongmask" 		"0"
-
-	"$phong"			"1"
-	"$phongalbedotint"		"0"
-	"$phongtint"                  	"[1 1 1]"
-	"$phongboost"                  	"0"
-	"$phongexponent"             	 "30"
-	"$phongfresnelranges"           "[1 5 8]"
+     "$phong" "1"
+     "$phongboost" "0.05"
+     "$phongexponent" "1"
+     "$phongfresnelranges" "[0.2 0.05 0]"
 	
-	"$rimlight"               "1"
-	"$rimlightexponent"       "10"
-	"$rimlightboost"          "0.3"
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "0"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
 
+	
 	"$detail" "detail\noise_detail_01"
 	"$detailscale" "10.563"
 	"$detailblendfactor" "0.2"
 	"$detailblendmode" "0"
-
 	
 	"$override" "{121 51 48}"
+	
     "Proxies"
     {
         "EnvMapDarken"
@@ -39,3 +37,9 @@
 		}
     }
 }
+
+
+
+
+
+

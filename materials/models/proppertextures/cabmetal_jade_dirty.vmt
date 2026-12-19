@@ -1,12 +1,13 @@
 "VertexLitGeneric"
 {
-"$basetexture"			"models\proppertextures\paint\acrylic\acrylic_dirty2"
+"$basetexture"			"models\proppertextures\paint\cabpaint\cabmetal_d"
 "$bumpmap" 			"models\proppertextures\paint\acrylic\acrylic_n"
+"$phongexponenttexture" "models\proppertextures\paint\acrylic2\acrylic2hw_e"
 
-    "$phong" "1"
-    "$phongboost" "0.05"
-	"$phongexponent" "5"
-    "$phongfresnelranges" "[1 0.1 0]"
+     "$phong" "1"
+     "$phongboost" "0.08"
+     "$phongexponent" "1"
+     "$phongfresnelranges" "[0.2 0.05 0]"
 	
     //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
     "$rimlight" "0"
@@ -14,21 +15,14 @@
     "$rimmask" "1"
     "$rimlightboost" "1"
 
-    "$normalmapalphaenvmapmask" "1"
-    "$envmapfresnel" "1"
-    "$envmap" "models/proppertextures/envmaps/specularity_00"
-    "$envmaptint" "[0.2 0.2 0.2]"
 	
-	"$envmap"                       	"env_cubemap"
-	"$envmaptint"                   	"[0.015 0.015 0.015]"
-	"$envmapfresnel" 		"0.5"
-
-	"$detail" 			"detail\plaster_detail_01"
-	"$detailscale" 		"30.283"
-	"$detailblendfactor" 	"0.15"
+	"$detail" 			"detail\scuffmark_detail"
+	"$detailscale" 		"3"
+	"$detailblendfactor" 	"0.35"
 	"$detailblendmode" 	"0"
 	
 	"$override" "{1 136 75}"
+	
     "Proxies"
     {
         "EnvMapDarken"
@@ -43,3 +37,12 @@
 		}
     }
 }
+
+
+
+
+
+
+
+
+
